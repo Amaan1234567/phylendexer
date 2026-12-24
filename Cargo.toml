@@ -3,4 +3,6 @@ name = "phylendexer"
 version = "0.1.0"
 edition = "2024"
 
+rustflags = ["-C", "target-cpu=native","target-feature=+sse3,+ssse3,+sse4.1,+sse4.2"]
+
 [dependencies]
