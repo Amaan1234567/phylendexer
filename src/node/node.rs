@@ -14,5 +14,4 @@ pub struct Node {
     file_name: String,
     parent: Arc<Mutex<Node>>,
     children: Vec<Arc<Mutex<Node>>>
-
 }
